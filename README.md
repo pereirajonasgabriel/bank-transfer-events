@@ -1,10 +1,10 @@
 # bank-transfer-events
 
-A small study project to learn event-driven architecture in practice, with Java 21, Spring Boot 3.3.x, Kafka and Kubernetes.
+A small study project to learn event-driven architecture in practice, with Java 21, Spring Boot 4.2.x, Kafka and Kubernetes.
 
 The goal is not to build a complete banking system. It is to understand, with as little code as possible, how services communicate through events and how they run on Kubernetes.
 
-> Work in progress: only the repository structure and the local Kafka exist so far.
+> Work in progress: the local Kafka and the `POST /transfers` endpoint exist so far. The API does not publish events yet.
 
 ## Planned flow
 
