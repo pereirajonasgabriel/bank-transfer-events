@@ -1,0 +1,6 @@
+services:
+  # Single broker in KRaft mode, using the image's default configuration
+  kafka:
+    image: apache/kafka:3.8.0
+    ports:
+      - "9092:9092"
