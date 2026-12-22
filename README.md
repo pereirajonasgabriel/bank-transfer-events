@@ -4,7 +4,7 @@ A small study project to learn event-driven architecture in practice, with Java 
 
 The goal is not to build a complete banking system. It is to understand, with as little code as possible, how services communicate through events and how they run on Kubernetes.
 
-> Work in progress: the local Kafka and the `POST /transfers` endpoint exist so far. The API does not publish events yet.
+> Work in progress: `transfer-api` publishes events to Kafka. `transfer-processor` does not exist yet.
 
 ## Planned flow
 
