@@ -4,7 +4,7 @@ A small study project to learn event-driven architecture in practice, with Java 
 
 The goal is not to build a complete banking system. It is to understand, with as little code as possible, how services communicate through events and how they run on Kubernetes.
 
-> Work in progress: both services work with the local Kafka. Docker images and Kubernetes manifests do not exist yet.
+> Work in progress: both services work with the local Kafka and have Docker images. Kubernetes manifests do not exist yet.
 
 ## Planned flow
 
