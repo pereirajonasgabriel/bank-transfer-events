@@ -1,0 +1,7 @@
+# Read by transfer-api and transfer-processor
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: transfer-config
+data:
+  KAFKA_BOOTSTRAP_SERVERS: kafka:9092
