@@ -9,18 +9,19 @@ The goal is not to build a complete banking system. It is to understand, with as
 An API receives transfer requests and publishes an event to Kafka. Another service consumes the event, applies simple rules and publishes the result to a second topic.
 
 ```
-client --POST /transfers--> transfer-api          answers 202 after Kafka confirms the event
-                                 |
-                                 |  key = source account
-                                 v
-                       [transfers.requested]      3 partitions
-                                 |
-                                 v
-                        transfer-processor        consumer group, 2 replicas on Kubernetes
-                                 |
-                                 |  APPROVED or REJECTED
-                                 v
-                       [transfers.processed]      3 partitions
+client
+  |  POST /transfers
+  v
+transfer-api
+  |  key = source account
+  v
+[transfers.requested]   3 partitions
+  |
+  v
+transfer-processor      1 consumer group
+  |  APPROVED or REJECTED
+  v
+[transfers.processed]   3 partitions
 ```
 
 A transfer is rejected if the source and destination accounts are the same, or if the amount is greater than R$ 10,000. Everything else is approved.
